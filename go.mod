@@ -1,6 +1,6 @@
 module github.com/florianl/memcache-probe
 
-go 1.26.11
+go 1.26.12
 
 tool (
 	github.com/cilium/ebpf/cmd/bpf2go
